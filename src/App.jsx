@@ -1,6 +1,7 @@
 import Componente from "@/components/Componente"
 import EsempioProps from "@/components/EsempioProps"
 import EsempioEvento from "@/components/EsempioEvento"
+import EsempioEventoToggle from "@/components/EsempioEventoToggle"
 
 export default function App() {
 
@@ -13,6 +14,7 @@ export default function App() {
 			<EsempioProps dati={numero} />
 			*/}
 			<EsempioEvento />
+			<EsempioEventoToggle />
 		</>
 	)
 }
